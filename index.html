@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registro de Matrícula - MDO Dental Training Center</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <img src="https://mdodentaltraining.org/wp-content/uploads/2025/08/Opera_Captura_de_pantalla_2025-04-15_182140_Captura20pantalla20a2012.42.18.pdf-removebg-preview-1.png" alt="MDO Logo">
+  </header>
+
+  <h1>Registro de Matrícula</h1>
+
+  <form id="mdoForm">
+
+    <div class="full">
+      <label>Nombre(s) y Apellidos Completos <span>*</span></label>
+      <input id="nombre" type="text" required>
+    </div>
+
+    <div>
+      <label>Número celular (personal) <span>*</span></label>
+      <input id="celular" type="tel" pattern="[0-9]{9}" required>
+    </div>
+
+    <div>
+      <label>Número Whatsapp (personal) <span>*</span></label>
+      <input id="whatsapp" type="tel" pattern="[0-9]{9}" required>
+    </div>
+
+    <div>
+      <label>Fecha de nacimiento <span>*</span></label>
+      <input id="fecha" type="date" required>
+    </div>
+
+    <div>
+      <label>DNI <span>*</span></label>
+      <input id="dni" type="text" pattern="[0-9]{8}" required>
+    </div>
+
+    <div>
+      <label>Correo Electrónico <span>*</span></label>
+      <input id="correo" type="email" required>
+    </div>
+
+    <div class="full">
+      <label>Lugar de residencia actual <span>*</span></label>
+      <input id="residencia" type="text" required>
+    </div>
+
+    <div>
+      <label>¿Tiene número de COP? <span>*</span></label>
+      <select id="copOption" required>
+        <option value="">Seleccione</option>
+        <option value="si">Sí</option>
+        <option value="no">No tengo</option>
+      </select>
+    </div>
+
+    <div id="copInputDiv" class="full hidden">
+      <label>Ingrese su número de COP <span>*</span></label>
+      <input id="cop" type="text">
+    </div>
+
+    <div class="full">
+      <label>Diplomado a Matricularse <span>*</span></label>
+      <select id="diplomado" required>
+        <option value="">Seleccione un diplomado</option>
+        <option>Estética Dental</option>
+        <option>Implantología Oral</option>
+        <option>Ortodoncia... desde otra perspectiva</option>
+        <option>Rehabilitación Oral Estético Funcional</option>
+        <option>Endodoncia con sistemas rotacionales</option>
+        <option>Cirugía Oral para el Odontólogo General</option>
+      </select>
+    </div>
+
+    <div>
+      <label>Sede a Elegir <span>*</span></label>
+      <select id="sede" required>
+        <option value="">Seleccione sede</option>
+        <option>MDO Trujillo</option>
+        <option>MDO Chiclayo</option>
+        <option>MDO Lima</option>
+      </select>
+    </div>
+
+    <div>
+      <label>Modalidad de inversión <span>*</span></label>
+      <select id="inversion" required>
+        <option value="">Seleccione</option>
+        <option>Regular</option>
+        <option>Anticipada</option>
+        <option>Preinscripción</option>
+      </select>
+    </div>
+
+    <div>
+      <label>¿Mi pago mensual es? <span>*</span></label>
+      <input id="pago" type="text" required>
+    </div>
+
+    <div>
+      <label>Fecha de pago de mis mensualidades <span>*</span></label>
+      <select id="fechaPago" required>
+        <option value="">Seleccione</option>
+        <option>Hasta los 5 de cada mes</option>
+        <option>Hasta los 15 de cada mes</option>
+        <option>Hasta los 25 de cada mes</option>
+      </select>
+    </div>
+
+    <div>
+      <label>¿Conozco el acta de compromiso? <span>*</span></label>
+      <select id="acta" required>
+        <option value="">Seleccione</option>
+        <option>Sí</option>
+        <option>No</option>
+      </select>
+    </div>
+
+    <div class="full">
+      <label>¿Conozco que debo adjuntar mi Título y Firma con fondo blanco? <span>*</span></label>
+      <select id="fotoTitulo" required>
+        <option value="">Seleccione</option>
+        <option>Sí</option>
+        <option>No</option>
+      </select>
+    </div>
+
+    <div class="full">
+      <label>Indique el nombre de su Asesor <span>*</span></label>
+      <select id="asesor" required>
+        <option value="">Seleccione su asesor</option>
+        <option>Yulia</option>
+        <option>Luis</option>
+        <option>Dayana</option>
+        <option>Víctor</option>
+        <option>Alicia</option>
+        <option>Yrwin</option>
+      </select>
+    </div>
+
+    <div class="buttons">
+      <button type="submit">Enviar Registro</button>
+      <button type="reset" class="reset-btn">Limpiar</button>
+    </div>
+
+  </form>
+</div>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
